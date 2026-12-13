@@ -356,7 +356,9 @@ export default function App() {
         <div className="brand">
           <span className="logo">♞</span>
           <div>
-            <h1>Chess</h1>
+            <h1>
+              Chess <span className="version-pill">v{__APP_VERSION__}</span>
+            </h1>
             <p className="subtitle">React · Vite · TypeScript engine</p>
           </div>
         </div>

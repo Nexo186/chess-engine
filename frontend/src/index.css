@@ -79,6 +79,21 @@ h1 {
   font-weight: 700;
 }
 
+.version-pill {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(110, 160, 255, 0.1);
+  color: #9dc0ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  vertical-align: middle;
+  font-variant-numeric: tabular-nums;
+}
+
 .subtitle {
   margin: 2px 0 0;
   font-size: 13px;

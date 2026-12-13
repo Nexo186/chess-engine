@@ -9,5 +9,12 @@
   "author": {
     "name": "NeXo",
     "email": "muhammodnader@gmail.com"
+  },
+  "info": {
+    "companyName": "NeXo",
+    "productName": "Chess",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2026 NeXo",
+    "comments": "Chess game with a built-in engine"
   }
 }
